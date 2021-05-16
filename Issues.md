@@ -1,0 +1,1 @@
+As this repo is just a test, I will not be accepting issues unless they are about errors in the Wiki or repo config
